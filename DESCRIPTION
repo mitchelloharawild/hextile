@@ -1,0 +1,26 @@
+Package: hextile
+Title: Generate Hex Sticker Tiling Graphics
+Version: 0.1.0
+Authors@R: 
+    c(person(given = "Mitchell",
+             family = "O'Hara-Wild",
+             email = "mail@mitchelloharawild.com",
+             role = c("aut", "cre"),
+             comment = c(ORCID = "0000-0001-6729-7695")))
+Description: Creates print-ready tiling graphics filled with a grid of
+    hexagons sized to the standard hex sticker dimensions (5.08 cm
+    circumdiameter). Useful for generating wallpapers or backgrounds for
+    hex sticker displays at any paper size and in any colour.
+License: MIT + file LICENSE
+URL: https://pkg.mitchelloharawild.com/hextile/, https://github.com/mitchelloharawild/hextile
+BugReports: https://github.com/mitchelloharawild/hextile/issues
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Depends:
+    R (>= 4.1.0)
+Imports: 
+    dplyr,
+    ggplot2,
+    purrr,
+    tidyr
