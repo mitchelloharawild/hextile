@@ -1,0 +1,9 @@
+url: https://pkg.mitchelloharawild.com/hextile/
+template:
+  opengraph:
+    image:
+      src: pkgdown/social-card.png
+      alt: "The hextile hex sticker"
+    twitter:
+      creator: "@mitchoharawild"
+      card: summary
