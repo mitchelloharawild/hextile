@@ -13,7 +13,7 @@ knitr::opts_chunk$set(
 )
 ```
 
-# hextile <a href="https://pkg.mitchelloharawild.com/hextile/"><img src="man/figures/logo.svg" align="right" height="139" alt="hextile website" /></a>
+# hextile <a href="https://pkg.mitchelloharawild.com/hextile/"><img src="man/figures/logo.svg" align="right" height="139" style="height: 139px; width: auto;" alt="hextile website" /></a>
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/mitchelloharawild/hextile/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mitchelloharawild/hextile/actions/workflows/R-CMD-check.yaml)
